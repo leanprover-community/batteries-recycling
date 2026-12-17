@@ -2,9 +2,9 @@
  "schema": 1,
  "repo": "leanprover-community/batteries-recycling",
  "branch": "nightly-testing",
- "sha": "f14752d2ed6dd18c79f5334c9ee2010ce49d5dce",
- "run": "https://github.com/leanprover-community/batteries-recycling/actions/runs/49949496133",
- "time": "2026-12-17T01:20:06+00:00",
+ "sha": "2c05f7eaef9239f1b213d5568ecf7eef66645aa9",
+ "run": "https://github.com/leanprover-community/batteries-recycling/actions/runs/49954544057",
+ "time": "2026-12-17T01:54:26+00:00",
  "toolchain": "leanprover/lean4:nightly-2026-12-15",
  "packages": [
   {
@@ -32,8 +32,8 @@
   "RBTree.WF"
  ],
  "declarations": {
-  "count": 773,
-  "sha256": "4babbbff7899d7d4c05d239d9ab78feccce5651731ebcfc076ed61485d942634",
+  "count": 1387,
+  "sha256": "0bbec9ca90ab07750cbbf0e65f7fc5320d85af23fb63f5935708a10ad48d7e7d",
   "file": "nightly-testing.decls.txt"
  }
 }

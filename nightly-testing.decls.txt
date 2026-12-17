@@ -1,57 +1,60 @@
-Array.SatisfiesM_anyM
-Array.SatisfiesM_anyM_iff_exists
-Array.SatisfiesM_foldlM
-Array.SatisfiesM_foldrM
-Array.SatisfiesM_mapFinIdxM
-Array.SatisfiesM_mapIdxM
-Array.SatisfiesM_mapM
-Array.SatisfiesM_mapM'
-Array.anyM.loop.congr_simp
-Array.foldlM.loop.congr_simp
-Array.foldrM.fold.congr_simp
-Array.mapFinIdxM.map.congr_simp
-Array.size_mapFinIdxM
-Array.size_mapIdxM
-Array.size_mapM
-Array.size_modifyM
+Array.SatisfiesM_anyM	2240637511413784741
+Array.SatisfiesM_anyM_iff_exists	8241798047613018220
+Array.SatisfiesM_foldlM	17712681931903909041
+Array.SatisfiesM_foldrM	9182790453950092213
+Array.SatisfiesM_mapFinIdxM	6845752277051032769
+Array.SatisfiesM_mapIdxM	13528911106805050444
+Array.SatisfiesM_mapM	13223340196135942489
+Array.SatisfiesM_mapM'	11100314059036434415
+Array.size_mapFinIdxM	1445244522824155183
+Array.size_mapIdxM	7793770934722180623
+Array.size_mapM	17701773878496847695
+Array.size_modifyM	12444065420285900585
 Batteries.HashMap
-Batteries.HashMap.contains
-Batteries.HashMap.empty
-Batteries.HashMap.erase
-Batteries.HashMap.find!
-Batteries.HashMap.find?
-Batteries.HashMap.findD
-Batteries.HashMap.findEntry?
-Batteries.HashMap.fold
-Batteries.HashMap.foldM
-Batteries.HashMap.forM
+Batteries.HashMap.casesOn
+Batteries.HashMap.contains	5595144756936473823
+Batteries.HashMap.ctorIdx
+Batteries.HashMap.empty	8446156420338650897
+Batteries.HashMap.erase	16343389470316797859
+Batteries.HashMap.find!	17236138358656043164
+Batteries.HashMap.find?	1581378566273477326
+Batteries.HashMap.findD	1398749238912202951
+Batteries.HashMap.findEntry?	10433043654069566741
+Batteries.HashMap.fold	12388568231510273010
+Batteries.HashMap.foldM	12055112667039155678
+Batteries.HashMap.forM	6454443943146838172
 Batteries.HashMap.inner
-Batteries.HashMap.insert
-Batteries.HashMap.insert'
+Batteries.HashMap.insert	3354316974217930854
+Batteries.HashMap.insert'	14493909833339105754
 Batteries.HashMap.instEmptyCollection
 Batteries.HashMap.instGetElemOptionTrue
 Batteries.HashMap.instInhabited
-Batteries.HashMap.isEmpty
-Batteries.HashMap.mergeWith
-Batteries.HashMap.mergeWithM
+Batteries.HashMap.isEmpty	13739232759403543848
+Batteries.HashMap.mergeWith	13754348259862220257
+Batteries.HashMap.mergeWithM	12719486103751898503
 Batteries.HashMap.mk
-Batteries.HashMap.mk.inj
-Batteries.HashMap.mk.injEq
-Batteries.HashMap.mk.sizeOf_spec
-Batteries.HashMap.modify
+Batteries.HashMap.mk.inj	6995446342521874673
+Batteries.HashMap.mk.injEq	15753714360543033177
+Batteries.HashMap.mk.noConfusion
+Batteries.HashMap.mk.sizeOf_spec	8514836397596997919
+Batteries.HashMap.modify	1708476268556080981
+Batteries.HashMap.noConfusion
 Batteries.HashMap.noConfusionType
-Batteries.HashMap.numBuckets
-Batteries.HashMap.ofList
-Batteries.HashMap.ofListWith
+Batteries.HashMap.numBuckets	18248313746487583498
+Batteries.HashMap.ofList	5908118570302946408
+Batteries.HashMap.ofListWith	3885738150518515896
 Batteries.HashMap.rec
-Batteries.HashMap.size
-Batteries.HashMap.toArray
-Batteries.HashMap.toList
-Batteries.mkHashMap
-List.satisfiesM_foldlM
-List.satisfiesM_foldrM
+Batteries.HashMap.recOn
+Batteries.HashMap.size	18248313746487583498
+Batteries.HashMap.toArray	12468425559099912528
+Batteries.HashMap.toList	17476962252911949073
+Batteries.mkHashMap	12830057759752704845
+List.satisfiesM_foldlM	12000803298699507899
+List.satisfiesM_foldrM	15471643225035978369
 List.toRBMap
 MonadSatisfying
+MonadSatisfying.casesOn
+MonadSatisfying.ctorIdx
 MonadSatisfying.instEStateM
 MonadSatisfying.instExcept
 MonadSatisfying.instExceptT
@@ -61,75 +64,85 @@ MonadSatisfying.instReaderT
 MonadSatisfying.instStateRefT'
 MonadSatisfying.instStateT
 MonadSatisfying.mk
+MonadSatisfying.mk.noConfusion
+MonadSatisfying.noConfusion
 MonadSatisfying.noConfusionType
 MonadSatisfying.rec
+MonadSatisfying.recOn
 MonadSatisfying.satisfying
-MonadSatisfying.satisfying.congr_simp
-MonadSatisfying.val_eq
+MonadSatisfying.satisfying.congr_simp	8870899478738731843
+MonadSatisfying.val_eq	14216842669564868207
 RBTree.RBColor
 RBTree.RBColor.black
-RBTree.RBColor.black.sizeOf_spec
+RBTree.RBColor.black.elim
+RBTree.RBColor.black.sizeOf_spec	8610519320983676988
+RBTree.RBColor.casesOn
+RBTree.RBColor.ctorElim
 RBTree.RBColor.ctorElimType
+RBTree.RBColor.ctorIdx
+RBTree.RBColor.noConfusion
 RBTree.RBColor.noConfusionType
 RBTree.RBColor.rec
+RBTree.RBColor.recOn
 RBTree.RBColor.red
-RBTree.RBColor.red.sizeOf_spec
+RBTree.RBColor.red.elim
+RBTree.RBColor.red.sizeOf_spec	5304902526093614707
 RBTree.RBMap
-RBTree.RBMap.Imp.instIsMonotoneProdByKeyFstMapSnd
-RBTree.RBMap.Imp.mapSnd
+RBTree.RBMap.Imp.instIsMonotoneProdByKeyFstMapSnd	8971654702994279582
+RBTree.RBMap.Imp.mapSnd	16611360728987609268
 RBTree.RBMap.Keys
 RBTree.RBMap.Keys.Stream
-RBTree.RBMap.Keys.Stream.next?
-RBTree.RBMap.Keys.toArray
-RBTree.RBMap.Keys.toList
-RBTree.RBMap.Keys.toStream
+RBTree.RBMap.Keys.Stream.next?	3168382360854784295
+RBTree.RBMap.Keys.toArray	6816464018835993780
+RBTree.RBMap.Keys.toList	8773274414114686212
+RBTree.RBMap.Keys.toStream	11936260873922350215
 RBTree.RBMap.Values
 RBTree.RBMap.Values.Stream
-RBTree.RBMap.Values.Stream.next?
-RBTree.RBMap.Values.toArray
-RBTree.RBMap.Values.toList
-RBTree.RBMap.Values.toStream
-RBTree.RBMap.all
-RBTree.RBMap.all₂
-RBTree.RBMap.alter
-RBTree.RBMap.alter.adapt
-RBTree.RBMap.any
+RBTree.RBMap.Values.Stream.next?	3051760803026179507
+RBTree.RBMap.Values.toArray	6012462758037121868
+RBTree.RBMap.Values.toList	9476185780664392230
+RBTree.RBMap.Values.toStream	9852605760659410485
+RBTree.RBMap.all	4723740913880403344
+RBTree.RBMap.all₂	10681962964484374017
+RBTree.RBMap.alter	230007102359551865
+RBTree.RBMap.alter.adapt	16854301842359287964
+RBTree.RBMap.any	4723740913880403344
 RBTree.RBMap.contains
-RBTree.RBMap.contains_iff_find?
-RBTree.RBMap.contains_iff_findEntry?
-RBTree.RBMap.default_eq
+RBTree.RBMap.contains_iff_find?	4948143251023116731
+RBTree.RBMap.contains_iff_findEntry?	17417851459485870771
+RBTree.RBMap.default_eq	2617803291159361183
 RBTree.RBMap.empty
-RBTree.RBMap.empty_eq
-RBTree.RBMap.empty_toList
-RBTree.RBMap.eqKeys
-RBTree.RBMap.erase
-RBTree.RBMap.filter
-RBTree.RBMap.find!
+RBTree.RBMap.empty_eq	18004560473154305073
+RBTree.RBMap.empty_toList	3531533715194890129
+RBTree.RBMap.eqKeys	9923449792931899813
+RBTree.RBMap.erase	7302213371942560176
+RBTree.RBMap.filter	12979479077344239171
+RBTree.RBMap.find!	17413801141371790818
 RBTree.RBMap.find?
-RBTree.RBMap.find?_congr
-RBTree.RBMap.find?_insert
-RBTree.RBMap.find?_insert_of_eq
-RBTree.RBMap.find?_insert_of_ne
-RBTree.RBMap.find?_some
-RBTree.RBMap.find?_some_mem_toList
-RBTree.RBMap.findD
+RBTree.RBMap.find?_congr	12020728914062108686
+RBTree.RBMap.find?_insert	15830742892098063906
+RBTree.RBMap.find?_insert_of_eq	17170264286017240652
+RBTree.RBMap.find?_insert_of_ne	7296080175619267585
+RBTree.RBMap.find?_some	15283086402637816354
+RBTree.RBMap.find?_some_mem_toList	296728787700064918
+RBTree.RBMap.findD	5719577946362481939
 RBTree.RBMap.findEntry?
-RBTree.RBMap.findEntry?_congr
-RBTree.RBMap.findEntry?_insert
-RBTree.RBMap.findEntry?_insert_of_eq
-RBTree.RBMap.findEntry?_insert_of_ne
-RBTree.RBMap.findEntry?_some
-RBTree.RBMap.findEntry?_some_eq_eq
-RBTree.RBMap.findEntry?_some_mem_toList
+RBTree.RBMap.findEntry?_congr	2584483986257049834
+RBTree.RBMap.findEntry?_insert	9685814309888898225
+RBTree.RBMap.findEntry?_insert_of_eq	12255292017622546924
+RBTree.RBMap.findEntry?_insert_of_ne	5779171490130110930
+RBTree.RBMap.findEntry?_some	6802481892931275555
+RBTree.RBMap.findEntry?_some_eq_eq	17049521526512963583
+RBTree.RBMap.findEntry?_some_mem_toList	16015097709539390490
 RBTree.RBMap.foldl
 RBTree.RBMap.foldlM
-RBTree.RBMap.foldlM_eq_foldlM_toList
-RBTree.RBMap.foldl_eq_foldl_toList
+RBTree.RBMap.foldlM_eq_foldlM_toList	14272877552612909085
+RBTree.RBMap.foldl_eq_foldl_toList	10402292307887141559
 RBTree.RBMap.foldr
-RBTree.RBMap.foldr_eq_foldr_toList
-RBTree.RBMap.forIn_eq_forIn_toList
+RBTree.RBMap.foldr_eq_foldr_toList	6949994687597989764
+RBTree.RBMap.forIn_eq_forIn_toList	10195534389103200042
 RBTree.RBMap.forM
-RBTree.RBMap.forM_eq_forM_toList
+RBTree.RBMap.forM_eq_forM_toList	1502100721634836421
 RBTree.RBMap.insert
 RBTree.RBMap.instBEq
 RBTree.RBMap.instCoeHeadKeysArray
@@ -141,357 +154,414 @@ RBTree.RBMap.instForInProdOfMonad
 RBTree.RBMap.instForInValuesOfMonad
 RBTree.RBMap.instForMKeysOfMonad
 RBTree.RBMap.instForMValuesOfMonad
-RBTree.RBMap.instIsStrictCut
-RBTree.RBMap.instIsStrictCutByKeyOfTransCmp
+RBTree.RBMap.instIsStrictCut	18061259300226687819
+RBTree.RBMap.instIsStrictCutByKeyOfTransCmp	16230985877803064198
 RBTree.RBMap.instRepr
 RBTree.RBMap.instStreamStream
 RBTree.RBMap.instStreamStream_1
 RBTree.RBMap.instToStreamKeysStream
 RBTree.RBMap.instToStreamStreamProd
 RBTree.RBMap.instToStreamValuesStream
-RBTree.RBMap.intersectWith
-RBTree.RBMap.isEmpty
-RBTree.RBMap.keys
-RBTree.RBMap.keysArray
-RBTree.RBMap.keysList
-RBTree.RBMap.lowerBound?
-RBTree.RBMap.mapVal
-RBTree.RBMap.max!
-RBTree.RBMap.max?
-RBTree.RBMap.mem_toList
-RBTree.RBMap.mem_toList_insert
-RBTree.RBMap.mem_toList_insert_of_mem
-RBTree.RBMap.mem_toList_insert_self
-RBTree.RBMap.mem_toList_unique
-RBTree.RBMap.mergeWith
-RBTree.RBMap.min!
-RBTree.RBMap.min?
-RBTree.RBMap.mkRBSet_eq
-RBTree.RBMap.modify
-RBTree.RBMap.ofArray
-RBTree.RBMap.ofList
-RBTree.RBMap.sdiff
+RBTree.RBMap.intersectWith	1372297727081078132
+RBTree.RBMap.isEmpty	12011669047088725890
+RBTree.RBMap.keys	7067635653319411368
+RBTree.RBMap.keysArray	16154984104077502244
+RBTree.RBMap.keysList	2166968426176885548
+RBTree.RBMap.lowerBound?	12932113463326260794
+RBTree.RBMap.mapVal	15064894796625418469
+RBTree.RBMap.max!	15155942497154508423
+RBTree.RBMap.max?	17218660826214506068
+RBTree.RBMap.mem_toList	17926478552551683039
+RBTree.RBMap.mem_toList_insert	8927027414612008545
+RBTree.RBMap.mem_toList_insert_of_mem	15404931066150680454
+RBTree.RBMap.mem_toList_insert_self	4159599424605648871
+RBTree.RBMap.mem_toList_unique	9948497090730819350
+RBTree.RBMap.mergeWith	1492821965550764486
+RBTree.RBMap.min!	15155942497154508423
+RBTree.RBMap.min?	17218660826214506068
+RBTree.RBMap.mkRBSet_eq	11758065294243630094
+RBTree.RBMap.modify	8683930278444043273
+RBTree.RBMap.ofArray	16201512761881344950
+RBTree.RBMap.ofList	3204149469054087676
+RBTree.RBMap.sdiff	18127987385221826080
 RBTree.RBMap.single
-RBTree.RBMap.single_toList
+RBTree.RBMap.single_toList	2714466892833407144
 RBTree.RBMap.size
-RBTree.RBMap.size_eq
+RBTree.RBMap.size_eq	12165540476933272508
 RBTree.RBMap.toList
-RBTree.RBMap.toList_sorted
-RBTree.RBMap.toStream_eq
-RBTree.RBMap.toStream_toList
-RBTree.RBMap.val_toList
-RBTree.RBMap.values
-RBTree.RBMap.valuesArray
-RBTree.RBMap.valuesList
+RBTree.RBMap.toList_sorted	17003573828132731672
+RBTree.RBMap.toStream_eq	8424030488218917182
+RBTree.RBMap.toStream_toList	12479772341398966164
+RBTree.RBMap.val_toList	6661175965484997474
+RBTree.RBMap.values	5509588651787292919
+RBTree.RBMap.valuesArray	16290808044802827759
+RBTree.RBMap.valuesList	14411741540334207049
 RBTree.RBNode
 RBTree.RBNode.All
-RBTree.RBNode.All.append
-RBTree.RBNode.All.balLeft
-RBTree.RBNode.All.balRight
-RBTree.RBNode.All.del
-RBTree.RBNode.All.imp
-RBTree.RBNode.All.ins
-RBTree.RBNode.All.lowerBound?
-RBTree.RBNode.All.lowerBound?_lb
-RBTree.RBNode.All.map
-RBTree.RBNode.All.reverse
-RBTree.RBNode.All.setRed
-RBTree.RBNode.All.trivial
-RBTree.RBNode.All.upperBound?
-RBTree.RBNode.All.upperBound?_ub
-RBTree.RBNode.All_and
-RBTree.RBNode.All_def
+RBTree.RBNode.All.append	6005956315471088245
+RBTree.RBNode.All.balLeft	14419223856719513165
+RBTree.RBNode.All.balRight	1697396136211251160
+RBTree.RBNode.All.del	1481540382580252053
+RBTree.RBNode.All.eq_def	18276942911127298712
+RBTree.RBNode.All.imp	10205369576807170389
+RBTree.RBNode.All.ins	7805125679345271687
+RBTree.RBNode.All.lowerBound?	10999559189944359342
+RBTree.RBNode.All.lowerBound?_lb	18004574218598205502
+RBTree.RBNode.All.map	10406195600416150576
+RBTree.RBNode.All.reverse	7032352852945084524
+RBTree.RBNode.All.setRed	14767429010836087514
+RBTree.RBNode.All.trivial	4658844711457945424
+RBTree.RBNode.All.upperBound?	9014858856298662341
+RBTree.RBNode.All.upperBound?_ub	296217216841524124
+RBTree.RBNode.All_and	15052020607105296739
+RBTree.RBNode.All_def	15897688982557209877
 RBTree.RBNode.Any
-RBTree.RBNode.Any_def
-RBTree.RBNode.Any_reverse
+RBTree.RBNode.Any.eq_def	14328623282973727269
+RBTree.RBNode.Any_def	12940489532931354145
+RBTree.RBNode.Any_reverse	3925040288735489402
 RBTree.RBNode.Balanced
-RBTree.RBNode.Balanced.alter
-RBTree.RBNode.Balanced.append
-RBTree.RBNode.Balanced.balLeft
-RBTree.RBNode.Balanced.balRight
+RBTree.RBNode.Balanced.alter	1128314569731676767
+RBTree.RBNode.Balanced.append	8554471440730381025
+RBTree.RBNode.Balanced.balLeft	2444167972288748339
+RBTree.RBNode.Balanced.balRight	1619516853467019244
 RBTree.RBNode.Balanced.below
 RBTree.RBNode.Balanced.below.black
+RBTree.RBNode.Balanced.below.casesOn
 RBTree.RBNode.Balanced.below.nil
 RBTree.RBNode.Balanced.below.rec
 RBTree.RBNode.Balanced.below.red
 RBTree.RBNode.Balanced.black
-RBTree.RBNode.Balanced.brecOn
-RBTree.RBNode.Balanced.del
-RBTree.RBNode.Balanced.depth_bound
-RBTree.RBNode.Balanced.depth_le
-RBTree.RBNode.Balanced.erase
-RBTree.RBNode.Balanced.ins
-RBTree.RBNode.Balanced.insert
-RBTree.RBNode.Balanced.le_size
-RBTree.RBNode.Balanced.map
-RBTree.RBNode.Balanced.modify
+RBTree.RBNode.Balanced.brecOn	13871922351213556280
+RBTree.RBNode.Balanced.casesOn
+RBTree.RBNode.Balanced.del	2838647075536113850
+RBTree.RBNode.Balanced.depth_bound	1733572012878328253
+RBTree.RBNode.Balanced.depth_le	9267318470765431456
+RBTree.RBNode.Balanced.erase	14710654935581630809
+RBTree.RBNode.Balanced.ins	13425796060136451424
+RBTree.RBNode.Balanced.insert	5247278298457866822
+RBTree.RBNode.Balanced.le_size	15227753262612392378
+RBTree.RBNode.Balanced.map	2216247219273758744
+RBTree.RBNode.Balanced.modify	8341576538950307621
 RBTree.RBNode.Balanced.nil
 RBTree.RBNode.Balanced.rec
+RBTree.RBNode.Balanced.recOn
 RBTree.RBNode.Balanced.red
-RBTree.RBNode.Balanced.reverse
-RBTree.RBNode.Balanced.setBlack
-RBTree.RBNode.Balanced.zoom
+RBTree.RBNode.Balanced.reverse	16432774821628155612
+RBTree.RBNode.Balanced.setBlack	10173318619031138631
+RBTree.RBNode.Balanced.zoom	17788070276282230443
 RBTree.RBNode.DelProp
-RBTree.RBNode.DelProp.redred
+RBTree.RBNode.DelProp.redred	15131415548767688983
 RBTree.RBNode.EMem
 RBTree.RBNode.IsCut
-RBTree.RBNode.IsCut.congr
-RBTree.RBNode.IsCut.gt_trans
-RBTree.RBNode.IsCut.le_gt_trans
-RBTree.RBNode.IsCut.le_lt_trans
-RBTree.RBNode.IsCut.lt_trans
+RBTree.RBNode.IsCut.casesOn
+RBTree.RBNode.IsCut.congr	2073715448459389218
+RBTree.RBNode.IsCut.gt_trans	18114853225186627329
+RBTree.RBNode.IsCut.le_gt_trans	11536992015875246859
+RBTree.RBNode.IsCut.le_lt_trans	9048643363753182281
+RBTree.RBNode.IsCut.lt_trans	16731037694853653921
 RBTree.RBNode.IsCut.mk
 RBTree.RBNode.IsCut.rec
+RBTree.RBNode.IsCut.recOn
 RBTree.RBNode.IsMonotone
-RBTree.RBNode.IsMonotone.lt_mono
+RBTree.RBNode.IsMonotone.casesOn
+RBTree.RBNode.IsMonotone.lt_mono	16420737005083950028
 RBTree.RBNode.IsMonotone.mk
 RBTree.RBNode.IsMonotone.rec
+RBTree.RBNode.IsMonotone.recOn
 RBTree.RBNode.IsStrictCut
-RBTree.RBNode.IsStrictCut.exact
+RBTree.RBNode.IsStrictCut.casesOn
+RBTree.RBNode.IsStrictCut.exact	3993284085788030142
 RBTree.RBNode.IsStrictCut.mk
 RBTree.RBNode.IsStrictCut.rec
-RBTree.RBNode.IsStrictCut.toIsCut
+RBTree.RBNode.IsStrictCut.recOn
+RBTree.RBNode.IsStrictCut.toIsCut	8842164802162777359
 RBTree.RBNode.Mem
 RBTree.RBNode.MemP
-RBTree.RBNode.Mem_reverse
+RBTree.RBNode.Mem_reverse	9079401688713373524
 RBTree.RBNode.OnRoot
 RBTree.RBNode.Ordered
-RBTree.RBNode.Ordered.alter
-RBTree.RBNode.Ordered.append
-RBTree.RBNode.Ordered.balLeft
-RBTree.RBNode.Ordered.balRight
-RBTree.RBNode.Ordered.balance1
-RBTree.RBNode.Ordered.balance2
-RBTree.RBNode.Ordered.del
-RBTree.RBNode.Ordered.erase
-RBTree.RBNode.Ordered.find?_some
-RBTree.RBNode.Ordered.ins
-RBTree.RBNode.Ordered.insert
-RBTree.RBNode.Ordered.le_max?
-RBTree.RBNode.Ordered.lowerBound?_exists
-RBTree.RBNode.Ordered.lowerBound?_greatest
-RBTree.RBNode.Ordered.lowerBound?_greatest_lb
-RBTree.RBNode.Ordered.lowerBound?_lt
-RBTree.RBNode.Ordered.lt_upperBound?
-RBTree.RBNode.Ordered.map
-RBTree.RBNode.Ordered.memP_iff_find?
-RBTree.RBNode.Ordered.memP_iff_lowerBound?
-RBTree.RBNode.Ordered.memP_iff_upperBound?
-RBTree.RBNode.Ordered.min?_le
-RBTree.RBNode.Ordered.modify
-RBTree.RBNode.Ordered.reverse
-RBTree.RBNode.Ordered.setBlack
-RBTree.RBNode.Ordered.setRed
-RBTree.RBNode.Ordered.toList_sorted
-RBTree.RBNode.Ordered.unique
-RBTree.RBNode.Ordered.upperBound?_exists
-RBTree.RBNode.Ordered.upperBound?_least
-RBTree.RBNode.Ordered.upperBound?_least_ub
-RBTree.RBNode.Ordered.zoom
-RBTree.RBNode.Ordered.zoom'
+RBTree.RBNode.Ordered.alter	9444845676882892653
+RBTree.RBNode.Ordered.append	11119163947150249560
+RBTree.RBNode.Ordered.balLeft	9124045445051243549
+RBTree.RBNode.Ordered.balRight	15887304607085437038
+RBTree.RBNode.Ordered.balance1	1077156690145967063
+RBTree.RBNode.Ordered.balance2	4259769447115787915
+RBTree.RBNode.Ordered.del	9546477411326009469
+RBTree.RBNode.Ordered.eq_def	2398190108143483374
+RBTree.RBNode.Ordered.erase	17321675496793569168
+RBTree.RBNode.Ordered.find?_some	13411198951142697155
+RBTree.RBNode.Ordered.ins	5858208077548642906
+RBTree.RBNode.Ordered.insert	18383261220413464552
+RBTree.RBNode.Ordered.le_max?	10934455721229135122
+RBTree.RBNode.Ordered.lowerBound?_exists	18444204672475769167
+RBTree.RBNode.Ordered.lowerBound?_greatest	2253187109513679499
+RBTree.RBNode.Ordered.lowerBound?_greatest_lb	16368553413098270037
+RBTree.RBNode.Ordered.lowerBound?_lt	5488941427129952017
+RBTree.RBNode.Ordered.lt_upperBound?	2169305201711595063
+RBTree.RBNode.Ordered.map	15740668738085570322
+RBTree.RBNode.Ordered.memP_iff_find?	4008883434009621150
+RBTree.RBNode.Ordered.memP_iff_lowerBound?	1405572615647228260
+RBTree.RBNode.Ordered.memP_iff_upperBound?	17692189537600060491
+RBTree.RBNode.Ordered.min?_le	15432701774686305980
+RBTree.RBNode.Ordered.modify	2608176790929814162
+RBTree.RBNode.Ordered.reverse	8664546943165478524
+RBTree.RBNode.Ordered.setBlack	13693390176741791840
+RBTree.RBNode.Ordered.setRed	2471868281055504746
+RBTree.RBNode.Ordered.toList_sorted	579724022839952615
+RBTree.RBNode.Ordered.unique	14591645702640949354
+RBTree.RBNode.Ordered.upperBound?_exists	9303259095587620553
+RBTree.RBNode.Ordered.upperBound?_least	8276358632811220330
+RBTree.RBNode.Ordered.upperBound?_least_ub	10770959260853481168
+RBTree.RBNode.Ordered.zoom	17231740084785546380
+RBTree.RBNode.Ordered.zoom'	10459303421430330543
 RBTree.RBNode.Path
-RBTree.RBNode.Path.AllL
-RBTree.RBNode.Path.AllR
+RBTree.RBNode.Path.AllL	4523298315638547671
+RBTree.RBNode.Path.AllR	4523298315638547671
 RBTree.RBNode.Path.Balanced
 RBTree.RBNode.Path.Balanced.below
 RBTree.RBNode.Path.Balanced.below.blackL
 RBTree.RBNode.Path.Balanced.below.blackR
+RBTree.RBNode.Path.Balanced.below.casesOn
 RBTree.RBNode.Path.Balanced.below.rec
 RBTree.RBNode.Path.Balanced.below.redL
 RBTree.RBNode.Path.Balanced.below.redR
 RBTree.RBNode.Path.Balanced.below.root
 RBTree.RBNode.Path.Balanced.blackL
 RBTree.RBNode.Path.Balanced.blackR
-RBTree.RBNode.Path.Balanced.brecOn
-RBTree.RBNode.Path.Balanced.del
-RBTree.RBNode.Path.Balanced.fill
-RBTree.RBNode.Path.Balanced.ins
-RBTree.RBNode.Path.Balanced.insert
-RBTree.RBNode.Path.Balanced.insertNew
+RBTree.RBNode.Path.Balanced.brecOn	788233016277146723
+RBTree.RBNode.Path.Balanced.casesOn
+RBTree.RBNode.Path.Balanced.del	1527776037002896484
+RBTree.RBNode.Path.Balanced.fill	1098273024171305135
+RBTree.RBNode.Path.Balanced.ins	13206903983336285275
+RBTree.RBNode.Path.Balanced.insert	9923833684971104550
+RBTree.RBNode.Path.Balanced.insertNew	7974090520354784721
 RBTree.RBNode.Path.Balanced.rec
+RBTree.RBNode.Path.Balanced.recOn
 RBTree.RBNode.Path.Balanced.redL
 RBTree.RBNode.Path.Balanced.redR
 RBTree.RBNode.Path.Balanced.root
 RBTree.RBNode.Path.Ordered
-RBTree.RBNode.Path.Ordered.del
-RBTree.RBNode.Path.Ordered.erase
-RBTree.RBNode.Path.Ordered.fill
-RBTree.RBNode.Path.Ordered.ins
-RBTree.RBNode.Path.Ordered.insert
-RBTree.RBNode.Path.Ordered.insertNew
+RBTree.RBNode.Path.Ordered.del	14578217500224585661
+RBTree.RBNode.Path.Ordered.eq_def	17817852909243324719
+RBTree.RBNode.Path.Ordered.erase	4936310178096017576
+RBTree.RBNode.Path.Ordered.fill	7057244834191410219
+RBTree.RBNode.Path.Ordered.ins	15827378483352995189
+RBTree.RBNode.Path.Ordered.insert	7471625354610310406
+RBTree.RBNode.Path.Ordered.insertNew	8089967373438486857
 RBTree.RBNode.Path.RootOrdered
-RBTree.RBNode.Path.Zoomed
-RBTree.RBNode.Path.Zoomed.toRootOrdered
-RBTree.RBNode.Path.brecOn.eq
+RBTree.RBNode.Path.RootOrdered.eq_def	2049769857513879612
+RBTree.RBNode.Path.Zoomed	5746793711780758261
+RBTree.RBNode.Path.Zoomed.toRootOrdered	16998267708477019710
+RBTree.RBNode.Path.below
+RBTree.RBNode.Path.brecOn
+RBTree.RBNode.Path.brecOn.eq	3310833002248853000
 RBTree.RBNode.Path.brecOn.go
+RBTree.RBNode.Path.casesOn
+RBTree.RBNode.Path.ctorElim
 RBTree.RBNode.Path.ctorElimType
+RBTree.RBNode.Path.ctorIdx
 RBTree.RBNode.Path.del
 RBTree.RBNode.Path.erase
 RBTree.RBNode.Path.fill
-RBTree.RBNode.Path.fill'
-RBTree.RBNode.Path.fill_toList
+RBTree.RBNode.Path.fill'	6117387666963297347
+RBTree.RBNode.Path.fill.eq_def	12839677324273135154
+RBTree.RBNode.Path.fill_toList	9930680153065999921
 RBTree.RBNode.Path.ins
-RBTree.RBNode.Path.ins_eq_fill
-RBTree.RBNode.Path.ins_toList
+RBTree.RBNode.Path.ins_eq_fill	18116895341620173571
+RBTree.RBNode.Path.ins_toList	10796528442897852178
 RBTree.RBNode.Path.insert
 RBTree.RBNode.Path.insertNew
-RBTree.RBNode.Path.insertNew_eq_insert
-RBTree.RBNode.Path.insertNew_toList
-RBTree.RBNode.Path.insert_toList
+RBTree.RBNode.Path.insertNew_eq_insert	15155723144955906077
+RBTree.RBNode.Path.insertNew_toList	10238096382375460494
+RBTree.RBNode.Path.insert_toList	3980066641725478710
 RBTree.RBNode.Path.left
-RBTree.RBNode.Path.left.inj
-RBTree.RBNode.Path.left.injEq
-RBTree.RBNode.Path.left.sizeOf_spec
+RBTree.RBNode.Path.left.elim
+RBTree.RBNode.Path.left.inj	13923675016904453822
+RBTree.RBNode.Path.left.injEq	13037140139140226896
+RBTree.RBNode.Path.left.noConfusion
+RBTree.RBNode.Path.left.sizeOf_spec	12628418105222931442
 RBTree.RBNode.Path.listL
+RBTree.RBNode.Path.listL.eq_def	16524091574716627555
 RBTree.RBNode.Path.listR
+RBTree.RBNode.Path.listR.eq_def	12147358966471008762
+RBTree.RBNode.Path.noConfusion
 RBTree.RBNode.Path.noConfusionType
-RBTree.RBNode.Path.ordered_iff
+RBTree.RBNode.Path.ordered_iff	4666776339196866015
 RBTree.RBNode.Path.rec
+RBTree.RBNode.Path.recOn
 RBTree.RBNode.Path.right
-RBTree.RBNode.Path.right.inj
-RBTree.RBNode.Path.right.injEq
-RBTree.RBNode.Path.right.sizeOf_spec
+RBTree.RBNode.Path.right.elim
+RBTree.RBNode.Path.right.inj	11670632232696346903
+RBTree.RBNode.Path.right.injEq	15540641892149265346
+RBTree.RBNode.Path.right.noConfusion
+RBTree.RBNode.Path.right.sizeOf_spec	16326255536087076383
 RBTree.RBNode.Path.root
-RBTree.RBNode.Path.root.sizeOf_spec
-RBTree.RBNode.Path.rootOrdered_iff
+RBTree.RBNode.Path.root.elim
+RBTree.RBNode.Path.root.sizeOf_spec	12449901212987506806
+RBTree.RBNode.Path.rootOrdered_iff	12048990361407401758
 RBTree.RBNode.Path.withList
-RBTree.RBNode.Path.zoom_del
-RBTree.RBNode.Path.zoom_fill
-RBTree.RBNode.Path.zoom_fill'
-RBTree.RBNode.Path.zoom_ins
-RBTree.RBNode.Path.zoom_insert
-RBTree.RBNode.Path.zoom_zoomed₁
-RBTree.RBNode.Path.zoom_zoomed₂
+RBTree.RBNode.Path.zoom_del	5136618092045047139
+RBTree.RBNode.Path.zoom_fill	7239982276191825879
+RBTree.RBNode.Path.zoom_fill'	16046262645231071972
+RBTree.RBNode.Path.zoom_ins	9094934936215006765
+RBTree.RBNode.Path.zoom_insert	14037475320616751201
+RBTree.RBNode.Path.zoom_zoomed₁	17984183122046251267
+RBTree.RBNode.Path.zoom_zoomed₂	3862638830612254966
 RBTree.RBNode.RedRed
-RBTree.RBNode.RedRed.balance1
-RBTree.RBNode.RedRed.balance2
+RBTree.RBNode.RedRed.balance1	4240854634457888756
+RBTree.RBNode.RedRed.balance2	11254760045350876886
 RBTree.RBNode.RedRed.balanced
-RBTree.RBNode.RedRed.imp
-RBTree.RBNode.RedRed.of_false
-RBTree.RBNode.RedRed.of_red
+RBTree.RBNode.RedRed.casesOn
+RBTree.RBNode.RedRed.imp	565783019448927397
+RBTree.RBNode.RedRed.of_false	15317307808382831927
+RBTree.RBNode.RedRed.of_red	15869835553626670682
 RBTree.RBNode.RedRed.rec
+RBTree.RBNode.RedRed.recOn
 RBTree.RBNode.RedRed.redred
-RBTree.RBNode.RedRed.reverse
-RBTree.RBNode.RedRed.setBlack
+RBTree.RBNode.RedRed.reverse	5127647472286398056
+RBTree.RBNode.RedRed.setBlack	11080491015729373751
 RBTree.RBNode.Slow.instDecidableEMem
 RBTree.RBNode.Slow.instDecidableMem
 RBTree.RBNode.Slow.instDecidableMemP
 RBTree.RBNode.Slow.instDecidableOrdered
 RBTree.RBNode.Stream
-RBTree.RBNode.Stream.brecOn.eq
+RBTree.RBNode.Stream.below
+RBTree.RBNode.Stream.brecOn
+RBTree.RBNode.Stream.brecOn.eq	14262324374745073013
 RBTree.RBNode.Stream.brecOn.go
+RBTree.RBNode.Stream.casesOn
 RBTree.RBNode.Stream.cons
-RBTree.RBNode.Stream.cons.inj
-RBTree.RBNode.Stream.cons.injEq
-RBTree.RBNode.Stream.cons.sizeOf_spec
+RBTree.RBNode.Stream.cons.elim
+RBTree.RBNode.Stream.cons.inj	13579021787277084536
+RBTree.RBNode.Stream.cons.injEq	1832323137213872246
+RBTree.RBNode.Stream.cons.noConfusion
+RBTree.RBNode.Stream.cons.sizeOf_spec	1256587883188656270
+RBTree.RBNode.Stream.ctorElim
 RBTree.RBNode.Stream.ctorElimType
+RBTree.RBNode.Stream.ctorIdx
 RBTree.RBNode.Stream.foldl
-RBTree.RBNode.Stream.foldl_eq_foldl_toList
+RBTree.RBNode.Stream.foldl.eq_def	7855381936351438391
+RBTree.RBNode.Stream.foldl_eq_foldl_toList	3161788742615231620
 RBTree.RBNode.Stream.foldr
-RBTree.RBNode.Stream.foldr_cons
-RBTree.RBNode.Stream.foldr_eq_foldr_toList
-RBTree.RBNode.Stream.forIn_eq_forIn_toList
+RBTree.RBNode.Stream.foldr.eq_def	382312275252876324
+RBTree.RBNode.Stream.foldr_cons	11023084118038159636
+RBTree.RBNode.Stream.foldr_eq_foldr_toList	9460326806672627797
+RBTree.RBNode.Stream.forIn_eq_forIn_toList	15053609803993325482
 RBTree.RBNode.Stream.next?
-RBTree.RBNode.Stream.next?_toList
+RBTree.RBNode.Stream.next?_toList	11465287150437057992
 RBTree.RBNode.Stream.nil
-RBTree.RBNode.Stream.nil.sizeOf_spec
+RBTree.RBNode.Stream.nil.elim
+RBTree.RBNode.Stream.nil.sizeOf_spec	11853266439251218112
+RBTree.RBNode.Stream.noConfusion
 RBTree.RBNode.Stream.noConfusionType
 RBTree.RBNode.Stream.rec
+RBTree.RBNode.Stream.recOn
 RBTree.RBNode.Stream.toList
-RBTree.RBNode.Stream.toList_cons
-RBTree.RBNode.Stream.toList_nil
+RBTree.RBNode.Stream.toList_cons	18223341037687022001
+RBTree.RBNode.Stream.toList_nil	15051824652724663058
 RBTree.RBNode.WF
-RBTree.RBNode.WF.alter
+RBTree.RBNode.WF.alter	11336028510140561037
 RBTree.RBNode.WF.below
+RBTree.RBNode.WF.below.casesOn
 RBTree.RBNode.WF.below.erase
 RBTree.RBNode.WF.below.insert
 RBTree.RBNode.WF.below.mk
 RBTree.RBNode.WF.below.rec
-RBTree.RBNode.WF.brecOn
-RBTree.RBNode.WF.depth_bound
+RBTree.RBNode.WF.brecOn	5457889672974695911
+RBTree.RBNode.WF.casesOn
+RBTree.RBNode.WF.depth_bound	11484442660753759155
 RBTree.RBNode.WF.erase
 RBTree.RBNode.WF.insert
 RBTree.RBNode.WF.mk
-RBTree.RBNode.WF.modify
-RBTree.RBNode.WF.out
+RBTree.RBNode.WF.modify	8410430225755831815
+RBTree.RBNode.WF.out	4944403023379250530
 RBTree.RBNode.WF.rec
-RBTree.RBNode.WF_iff
-RBTree.RBNode.all
-RBTree.RBNode.all_iff
-RBTree.RBNode.all₂
+RBTree.RBNode.WF.recOn
+RBTree.RBNode.WF_iff	11334448214858846983
+RBTree.RBNode.all	4190400332879542930
+RBTree.RBNode.all_iff	4906639043402623022
+RBTree.RBNode.all₂	8649350272871559019
 RBTree.RBNode.alter
-RBTree.RBNode.any
-RBTree.RBNode.any_iff
+RBTree.RBNode.any	4190400332879542930
+RBTree.RBNode.any_iff	2773565029150992710
 RBTree.RBNode.append
+RBTree.RBNode.append.eq_def	7815394520414358167
 RBTree.RBNode.balLeft
-RBTree.RBNode.balLeft.fun_cases_unfolding
-RBTree.RBNode.balLeft_toList
+RBTree.RBNode.balLeft_toList	4937444884769052194
 RBTree.RBNode.balRight
-RBTree.RBNode.balRight.fun_cases_unfolding
-RBTree.RBNode.balRight_toList
+RBTree.RBNode.balRight_toList	10549082837243575398
 RBTree.RBNode.balance1
-RBTree.RBNode.balance1_All
-RBTree.RBNode.balance1_eq
-RBTree.RBNode.balance1_toList
+RBTree.RBNode.balance1_All	2998686895916725067
+RBTree.RBNode.balance1_eq	3933884612472769683
+RBTree.RBNode.balance1_toList	12362479146823808177
 RBTree.RBNode.balance2
-RBTree.RBNode.balance2_All
-RBTree.RBNode.balance2_eq
-RBTree.RBNode.balance2_toList
-RBTree.RBNode.brecOn.eq
+RBTree.RBNode.balance2_All	14930429555054142594
+RBTree.RBNode.balance2_eq	14304877409854009534
+RBTree.RBNode.balance2_toList	15319240645849399625
+RBTree.RBNode.below
+RBTree.RBNode.brecOn
+RBTree.RBNode.brecOn.eq	17088948045613440447
 RBTree.RBNode.brecOn.go
+RBTree.RBNode.casesOn
 RBTree.RBNode.cmpEq
-RBTree.RBNode.cmpEq.RootOrdered_congr
-RBTree.RBNode.cmpEq.lt_congr_left
-RBTree.RBNode.cmpEq.lt_congr_right
-RBTree.RBNode.cmpEq_iff
+RBTree.RBNode.cmpEq.RootOrdered_congr	16617435088433782465
+RBTree.RBNode.cmpEq.lt_congr_left	16951979800781273644
+RBTree.RBNode.cmpEq.lt_congr_right	16087810338246632576
+RBTree.RBNode.cmpEq_iff	17536994979601649133
 RBTree.RBNode.cmpLT
-RBTree.RBNode.cmpLT.flip
-RBTree.RBNode.cmpLT.trans
-RBTree.RBNode.cmpLT.trans_l
-RBTree.RBNode.cmpLT.trans_r
-RBTree.RBNode.cmpLT_iff
+RBTree.RBNode.cmpLT.flip	18253921877005836561
+RBTree.RBNode.cmpLT.trans	9886643481790459642
+RBTree.RBNode.cmpLT.trans_l	183442363828743942
+RBTree.RBNode.cmpLT.trans_r	8026377637917240768
+RBTree.RBNode.cmpLT_iff	17377400806498521488
+RBTree.RBNode.ctorElim
 RBTree.RBNode.ctorElimType
+RBTree.RBNode.ctorIdx
 RBTree.RBNode.del
-RBTree.RBNode.delRoot
-RBTree.RBNode.depth
-RBTree.RBNode.depthLB
-RBTree.RBNode.depthLB_le
-RBTree.RBNode.depthUB
-RBTree.RBNode.depthUB_le
-RBTree.RBNode.depthUB_le_two_depthLB
+RBTree.RBNode.delRoot	3478155122555684713
+RBTree.RBNode.depth	4656481089355876870
+RBTree.RBNode.depthLB	688578391761841781
+RBTree.RBNode.depthLB_le	5797670190019393886
+RBTree.RBNode.depthUB	688578391761841781
+RBTree.RBNode.depthUB_le	2418271294609011692
+RBTree.RBNode.depthUB_le_two_depthLB	6296639535874697722
 RBTree.RBNode.erase
-RBTree.RBNode.exists_find?_insert_self
-RBTree.RBNode.exists_insert_toList_zoom_nil
-RBTree.RBNode.exists_insert_toList_zoom_node
+RBTree.RBNode.exists_find?_insert_self	2569537686048722359
+RBTree.RBNode.exists_insert_toList_zoom_nil	7765497517737752077
+RBTree.RBNode.exists_insert_toList_zoom_node	770856056939729478
 RBTree.RBNode.find?
-RBTree.RBNode.find?_eq_zoom
-RBTree.RBNode.find?_insert_self
-RBTree.RBNode.find?_reverse
-RBTree.RBNode.find?_some_eq_eq
-RBTree.RBNode.find?_some_mem
-RBTree.RBNode.find?_some_memP
-RBTree.RBNode.fold
+RBTree.RBNode.find?_eq_zoom	16093358910170213633
+RBTree.RBNode.find?_insert_self	8025992991571634572
+RBTree.RBNode.find?_reverse	4979263351209577919
+RBTree.RBNode.find?_some_eq_eq	16028141494965824867
+RBTree.RBNode.find?_some_mem	17532874455542961353
+RBTree.RBNode.find?_some_memP	9387807241219580851
+RBTree.RBNode.fold	11187337352881612715
 RBTree.RBNode.foldl
+RBTree.RBNode.foldl.eq_def	18140155058773079489
 RBTree.RBNode.foldlM
-RBTree.RBNode.foldlM_eq_foldlM_toList
-RBTree.RBNode.foldl_eq_foldl_toList
-RBTree.RBNode.foldl_reverse
+RBTree.RBNode.foldlM.eq_def	8180807126865213154
+RBTree.RBNode.foldlM_eq_foldlM_toList	82125244598378997
+RBTree.RBNode.foldl_eq_foldl_toList	13658284856195078561
+RBTree.RBNode.foldl_reverse	5040926132663604371
 RBTree.RBNode.foldr
-RBTree.RBNode.foldr_cons
-RBTree.RBNode.foldr_eq_foldr_toList
-RBTree.RBNode.foldr_reverse
+RBTree.RBNode.foldr.eq_def	7817583248872891633
+RBTree.RBNode.foldr_cons	11557611133186493725
+RBTree.RBNode.foldr_eq_foldr_toList	8769334318844865930
+RBTree.RBNode.foldr_reverse	1594100379539795632
 RBTree.RBNode.forIn
 RBTree.RBNode.forIn.visit
-RBTree.RBNode.forIn_eq_forIn_toList
-RBTree.RBNode.forIn_visit_eq_bindList
+RBTree.RBNode.forIn_eq_forIn_toList	15053609803993325482
+RBTree.RBNode.forIn_visit_eq_bindList	15904732203039014543
 RBTree.RBNode.forM
-RBTree.RBNode.forM_eq_forM_toList
+RBTree.RBNode.forM.eq_def	13519254830170455553
+RBTree.RBNode.forM_eq_forM_toList	9556489461473479107
 RBTree.RBNode.ins
 RBTree.RBNode.insert
-RBTree.RBNode.insert_setBlack
-RBTree.RBNode.insert_toList_zoom
-RBTree.RBNode.insert_toList_zoom_nil
-RBTree.RBNode.insert_toList_zoom_node
+RBTree.RBNode.insert_setBlack	10837965407489749532
+RBTree.RBNode.insert_toList_zoom	9901550395203114400
+RBTree.RBNode.insert_toList_zoom_nil	12806300997900792663
+RBTree.RBNode.insert_toList_zoom_node	9698012846823208147
 RBTree.RBNode.instBEq
 RBTree.RBNode.instDecidableAllOfDecidablePred
 RBTree.RBNode.instDecidableAnyOfDecidablePred
@@ -500,157 +570,168 @@ RBTree.RBNode.instDecidableCmpLTOfTransCmp
 RBTree.RBNode.instDecidableOrderedOfTransCmp
 RBTree.RBNode.instEmptyCollection
 RBTree.RBNode.instForInOfMonad
-RBTree.RBNode.instIsCutFlipOrderingSwap
-RBTree.RBNode.instIsStrictCut
-RBTree.RBNode.instIsStrictCutFlipOrderingSwap
+RBTree.RBNode.instIsCutFlipOrderingSwap	524590669085028378
+RBTree.RBNode.instIsStrictCut	18061259300226687819
+RBTree.RBNode.instIsStrictCutFlipOrderingSwap	1831095963054916565
 RBTree.RBNode.instMembership
 RBTree.RBNode.instStreamStream
 RBTree.RBNode.instToStreamStream
 RBTree.RBNode.isBlack
 RBTree.RBNode.isOrdered
-RBTree.RBNode.isOrdered_iff
-RBTree.RBNode.isOrdered_iff'
+RBTree.RBNode.isOrdered_iff	2818731859375690212
+RBTree.RBNode.isOrdered_iff'	12890127151231090454
 RBTree.RBNode.isRed
-RBTree.RBNode.isRed_reverse
+RBTree.RBNode.isRed_reverse	18333429544156415689
 RBTree.RBNode.lowerBound?
-RBTree.RBNode.lowerBound?_eq_find?
-RBTree.RBNode.lowerBound?_le
-RBTree.RBNode.lowerBound?_le'
-RBTree.RBNode.lowerBound?_mem
-RBTree.RBNode.lowerBound?_mem_lb
-RBTree.RBNode.lowerBound?_of_some
-RBTree.RBNode.lowerBound?_reverse
+RBTree.RBNode.lowerBound?_eq_find?	2288464162739809335
+RBTree.RBNode.lowerBound?_le	16762822584509000162
+RBTree.RBNode.lowerBound?_le'	16189479679337556355
+RBTree.RBNode.lowerBound?_mem	5240663853699002884
+RBTree.RBNode.lowerBound?_mem_lb	16754688004215921637
+RBTree.RBNode.lowerBound?_of_some	6633682390280391794
+RBTree.RBNode.lowerBound?_reverse	16723091472938733294
 RBTree.RBNode.map
 RBTree.RBNode.max?
-RBTree.RBNode.max?_eq_toList_getLast?
-RBTree.RBNode.max?_mem
-RBTree.RBNode.max?_reverse
-RBTree.RBNode.memP_def
-RBTree.RBNode.memP_reverse
-RBTree.RBNode.mem_congr
-RBTree.RBNode.mem_def
-RBTree.RBNode.mem_insert
-RBTree.RBNode.mem_insert_of_mem
-RBTree.RBNode.mem_insert_self
-RBTree.RBNode.mem_nil
-RBTree.RBNode.mem_node
-RBTree.RBNode.mem_reverse
-RBTree.RBNode.mem_toList
+RBTree.RBNode.max?_eq_toList_getLast?	14138476749956734834
+RBTree.RBNode.max?_mem	13449852864220813305
+RBTree.RBNode.max?_reverse	18390389666028738842
+RBTree.RBNode.memP_def	4525420178656902501
+RBTree.RBNode.memP_reverse	2684169254931582734
+RBTree.RBNode.mem_congr	13236967752633380561
+RBTree.RBNode.mem_def	16882021268815335337
+RBTree.RBNode.mem_insert	3910719893906640253
+RBTree.RBNode.mem_insert_of_mem	653437150833165383
+RBTree.RBNode.mem_insert_self	8489233851303086875
+RBTree.RBNode.mem_nil	5653690507458114068
+RBTree.RBNode.mem_node	7331528333933218018
+RBTree.RBNode.mem_reverse	12114849846089713734
+RBTree.RBNode.mem_toList	10837107807237238787
 RBTree.RBNode.min?
-RBTree.RBNode.min?_eq_toList_head?
-RBTree.RBNode.min?_mem
-RBTree.RBNode.min?_reverse
+RBTree.RBNode.min?_eq_toList_head?	1390907364867389488
+RBTree.RBNode.min?_mem	12308784847903549772
+RBTree.RBNode.min?_reverse	15334246773118381786
 RBTree.RBNode.modify
-RBTree.RBNode.modify_eq_alter
+RBTree.RBNode.modify_eq_alter	3708977754216860535
 RBTree.RBNode.nil
-RBTree.RBNode.nil.sizeOf_spec
+RBTree.RBNode.nil.elim
+RBTree.RBNode.nil.sizeOf_spec	7984292210076306727
+RBTree.RBNode.noConfusion
 RBTree.RBNode.noConfusionType
 RBTree.RBNode.node
-RBTree.RBNode.node.inj
-RBTree.RBNode.node.injEq
-RBTree.RBNode.node.sizeOf_spec
-RBTree.RBNode.ordered_iff
+RBTree.RBNode.node.elim
+RBTree.RBNode.node.inj	9941273594200905381
+RBTree.RBNode.node.injEq	6584331507409581087
+RBTree.RBNode.node.noConfusion
+RBTree.RBNode.node.sizeOf_spec	12195518702375185061
+RBTree.RBNode.ordered_iff	2538932686825646681
 RBTree.RBNode.rec
+RBTree.RBNode.recOn
 RBTree.RBNode.reverse
-RBTree.RBNode.reverse_balLeft
-RBTree.RBNode.reverse_balRight
-RBTree.RBNode.reverse_balance1
-RBTree.RBNode.reverse_balance2
-RBTree.RBNode.reverse_eq_iff
-RBTree.RBNode.reverse_ins
-RBTree.RBNode.reverse_insert
-RBTree.RBNode.reverse_reverse
-RBTree.RBNode.reverse_setBlack
-RBTree.RBNode.reverse_setRed
-RBTree.RBNode.reverse_size
+RBTree.RBNode.reverse.eq_def	15995742727647957404
+RBTree.RBNode.reverse_balLeft	2964165061474908180
+RBTree.RBNode.reverse_balRight	12605669755229465829
+RBTree.RBNode.reverse_balance1	325177785797385814
+RBTree.RBNode.reverse_balance2	3976133070589867224
+RBTree.RBNode.reverse_eq_iff	994432738624641051
+RBTree.RBNode.reverse_ins	12010168064820209817
+RBTree.RBNode.reverse_insert	11383851380458592838
+RBTree.RBNode.reverse_reverse	7134188481801480688
+RBTree.RBNode.reverse_setBlack	14027221537319624947
+RBTree.RBNode.reverse_setRed	8675068736970337259
+RBTree.RBNode.reverse_size	11096252380673715662
 RBTree.RBNode.root?
 RBTree.RBNode.setBlack
-RBTree.RBNode.setBlack_idem
-RBTree.RBNode.setBlack_toList
+RBTree.RBNode.setBlack_idem	2024712966618424801
+RBTree.RBNode.setBlack_toList	32265604390652684
 RBTree.RBNode.setRed
-RBTree.RBNode.setRed_toList
-RBTree.RBNode.setRoot
+RBTree.RBNode.setRed_toList	1718003132678519115
+RBTree.RBNode.setRoot	17173191761157111341
 RBTree.RBNode.size
-RBTree.RBNode.size_eq
-RBTree.RBNode.size_lt_depth
-RBTree.RBNode.toArray
+RBTree.RBNode.size.eq_def	8902968666812387502
+RBTree.RBNode.size_eq	12409328756468824767
+RBTree.RBNode.size_lt_depth	10549138434367478135
+RBTree.RBNode.toArray	8831366971577479704
 RBTree.RBNode.toList
-RBTree.RBNode.toList_nil
-RBTree.RBNode.toList_node
-RBTree.RBNode.toList_reverse
+RBTree.RBNode.toList_nil	12213790581134459088
+RBTree.RBNode.toList_node	13235089570431594186
+RBTree.RBNode.toList_reverse	8919488447487314823
 RBTree.RBNode.toStream
-RBTree.RBNode.toStream_toList
-RBTree.RBNode.toStream_toList'
+RBTree.RBNode.toStream_toList	13128290887474978723
+RBTree.RBNode.toStream_toList'	14898796388322670770
 RBTree.RBNode.upperBound?
-RBTree.RBNode.upperBound?_eq_find?
-RBTree.RBNode.upperBound?_ge
-RBTree.RBNode.upperBound?_ge'
-RBTree.RBNode.upperBound?_mem
-RBTree.RBNode.upperBound?_mem_ub
-RBTree.RBNode.upperBound?_of_some
-RBTree.RBNode.upperBound?_reverse
+RBTree.RBNode.upperBound?_eq_find?	6885196952784930754
+RBTree.RBNode.upperBound?_ge	12524126325760128046
+RBTree.RBNode.upperBound?_ge'	6129341817457864443
+RBTree.RBNode.upperBound?_mem	17538977269874510525
+RBTree.RBNode.upperBound?_mem_ub	8925540149758707051
+RBTree.RBNode.upperBound?_of_some	17111203220982918060
+RBTree.RBNode.upperBound?_reverse	3540693248059015374
 RBTree.RBNode.zoom
-RBTree.RBNode.zoom_toList
+RBTree.RBNode.zoom_toList	14792736523815976329
 RBTree.RBSet
 RBTree.RBSet.AlterWF
+RBTree.RBSet.AlterWF.casesOn
 RBTree.RBSet.AlterWF.mk
 RBTree.RBSet.AlterWF.rec
-RBTree.RBSet.AlterWF.wf
+RBTree.RBSet.AlterWF.recOn
+RBTree.RBSet.AlterWF.wf	9974007232025712852
 RBTree.RBSet.EMem
 RBTree.RBSet.Mem
 RBTree.RBSet.MemP
 RBTree.RBSet.ModifyWF
+RBTree.RBSet.ModifyWF.casesOn
 RBTree.RBSet.ModifyWF.mk
-RBTree.RBSet.ModifyWF.of_eq
+RBTree.RBSet.ModifyWF.of_eq	3688541499016226656
 RBTree.RBSet.ModifyWF.rec
-RBTree.RBSet.ModifyWF.wf
+RBTree.RBSet.ModifyWF.recOn
+RBTree.RBSet.ModifyWF.wf	14795500567430353141
 RBTree.RBSet.Slow.instDecidableEMem
 RBTree.RBSet.Slow.instDecidableMem
 RBTree.RBSet.Slow.instDecidableMemP
-RBTree.RBSet.all
-RBTree.RBSet.all₂
-RBTree.RBSet.alterP
-RBTree.RBSet.any
+RBTree.RBSet.all	12277287465361856895
+RBTree.RBSet.all₂	9776702248067654611
+RBTree.RBSet.alterP	8945687039005482738
+RBTree.RBSet.any	12277287465361856895
 RBTree.RBSet.contains
-RBTree.RBSet.containsP
-RBTree.RBSet.contains_iff
-RBTree.RBSet.default_eq
+RBTree.RBSet.containsP	2537156323817018140
+RBTree.RBSet.contains_iff	5899837589777722936
+RBTree.RBSet.default_eq	17418290755544200325
 RBTree.RBSet.empty
-RBTree.RBSet.empty_eq
-RBTree.RBSet.empty_toList
-RBTree.RBSet.erase
-RBTree.RBSet.filter
-RBTree.RBSet.find!
+RBTree.RBSet.empty_eq	5988869626164557004
+RBTree.RBSet.empty_toList	15326314883132988015
+RBTree.RBSet.erase	6936745081878044570
+RBTree.RBSet.filter	13535990134576960102
+RBTree.RBSet.find!	15791884004958161422
 RBTree.RBSet.find?
-RBTree.RBSet.find?_congr
-RBTree.RBSet.find?_insert
-RBTree.RBSet.find?_insert_of_eq
-RBTree.RBSet.find?_insert_of_ne
-RBTree.RBSet.find?_some
-RBTree.RBSet.find?_some_eq_eq
-RBTree.RBSet.find?_some_mem
-RBTree.RBSet.find?_some_mem_toList
-RBTree.RBSet.findP!
+RBTree.RBSet.find?_congr	15524904313623181156
+RBTree.RBSet.find?_insert	12152430145653724613
+RBTree.RBSet.find?_insert_of_eq	7943329877414792528
+RBTree.RBSet.find?_insert_of_ne	10221518707483540020
+RBTree.RBSet.find?_some	4861778969550745922
+RBTree.RBSet.find?_some_eq_eq	4873166851248599997
+RBTree.RBSet.find?_some_mem	2325888294093957339
+RBTree.RBSet.find?_some_mem_toList	9771006906771202422
+RBTree.RBSet.findP!	15334095505342776025
 RBTree.RBSet.findP?
-RBTree.RBSet.findP?_insert
-RBTree.RBSet.findP?_insert_of_eq
-RBTree.RBSet.findP?_insert_of_ne
-RBTree.RBSet.findP?_some
-RBTree.RBSet.findP?_some_eq_eq
-RBTree.RBSet.findP?_some_memP
-RBTree.RBSet.findP?_some_mem_toList
-RBTree.RBSet.findPD
+RBTree.RBSet.findP?_insert	18241405835651530931
+RBTree.RBSet.findP?_insert_of_eq	8114835876621381702
+RBTree.RBSet.findP?_insert_of_ne	7670042126324860507
+RBTree.RBSet.findP?_some	6723240132997103804
+RBTree.RBSet.findP?_some_eq_eq	8557648903671852784
+RBTree.RBSet.findP?_some_memP	3878577523850089652
+RBTree.RBSet.findP?_some_mem_toList	5482966752760257140
+RBTree.RBSet.findPD	16357519804179474293
 RBTree.RBSet.foldl
 RBTree.RBSet.foldlM
-RBTree.RBSet.foldlM_eq_foldlM_toList
-RBTree.RBSet.foldl_eq_foldl_toList
+RBTree.RBSet.foldlM_eq_foldlM_toList	308677183632266600
+RBTree.RBSet.foldl_eq_foldl_toList	14852961509218408213
 RBTree.RBSet.foldr
-RBTree.RBSet.foldr_eq_foldr_toList
-RBTree.RBSet.forIn_eq_forIn_toList
+RBTree.RBSet.foldr_eq_foldr_toList	4628829013722648693
+RBTree.RBSet.forIn_eq_forIn_toList	13265640823514262927
 RBTree.RBSet.forM
-RBTree.RBSet.forM_eq_forM_toList
+RBTree.RBSet.forM_eq_forM_toList	5690887122250187773
 RBTree.RBSet.insert
-RBTree.RBSet.insertMany
+RBTree.RBSet.insertMany	10027433997801430164
 RBTree.RBSet.instBEq
 RBTree.RBSet.instDecidableMemOfTransCmp
 RBTree.RBSet.instEmptyCollection
@@ -661,113 +742,113 @@ RBTree.RBSet.instRepr
 RBTree.RBSet.instSDiff
 RBTree.RBSet.instToStreamStream
 RBTree.RBSet.instUnion
-RBTree.RBSet.intersectWith
+RBTree.RBSet.intersectWith	7450287377646342364
 RBTree.RBSet.isEmpty
-RBTree.RBSet.isEmpty_iff_toList_eq_nil
+RBTree.RBSet.isEmpty_iff_toList_eq_nil	7369835652018448324
 RBTree.RBSet.lowerBound?
-RBTree.RBSet.lowerBound?_eq_find?
-RBTree.RBSet.lowerBound?_exists
-RBTree.RBSet.lowerBound?_le
-RBTree.RBSet.lowerBound?_lt
-RBTree.RBSet.lowerBound?_mem
-RBTree.RBSet.lowerBound?_mem_toList
+RBTree.RBSet.lowerBound?_eq_find?	17058091083596201311
+RBTree.RBSet.lowerBound?_exists	9589236784471343673
+RBTree.RBSet.lowerBound?_le	7414067927424942900
+RBTree.RBSet.lowerBound?_lt	643589841138904459
+RBTree.RBSet.lowerBound?_mem	14954144991714662561
+RBTree.RBSet.lowerBound?_mem_toList	12144785039167732870
 RBTree.RBSet.lowerBoundP?
-RBTree.RBSet.lowerBoundP?_eq_findP?
-RBTree.RBSet.lowerBoundP?_exists
-RBTree.RBSet.lowerBoundP?_greatest
-RBTree.RBSet.lowerBoundP?_le
-RBTree.RBSet.lowerBoundP?_lt
-RBTree.RBSet.lowerBoundP?_mem
-RBTree.RBSet.lowerBoundP?_mem_toList
-RBTree.RBSet.lt_upperBound?
-RBTree.RBSet.lt_upperBoundP?
-RBTree.RBSet.map
-RBTree.RBSet.mapMonotone
-RBTree.RBSet.max!
-RBTree.RBSet.max?
-RBTree.RBSet.memP_iff_findP?
-RBTree.RBSet.memP_iff_lowerBoundP?
-RBTree.RBSet.memP_iff_upperBoundP?
-RBTree.RBSet.mem_congr
-RBTree.RBSet.mem_iff_find?
-RBTree.RBSet.mem_iff_lowerBound?
-RBTree.RBSet.mem_iff_mem_toList
-RBTree.RBSet.mem_iff_upperBound?
-RBTree.RBSet.mem_insert
-RBTree.RBSet.mem_insert_of_eq
-RBTree.RBSet.mem_insert_of_mem
-RBTree.RBSet.mem_insert_of_mem_toList
-RBTree.RBSet.mem_insert_self
-RBTree.RBSet.mem_of_mem_toList
-RBTree.RBSet.mem_toList
-RBTree.RBSet.mem_toList_insert
-RBTree.RBSet.mem_toList_insert_of_mem
-RBTree.RBSet.mem_toList_insert_self
-RBTree.RBSet.mem_toList_unique
-RBTree.RBSet.mergeWith
-RBTree.RBSet.min!
-RBTree.RBSet.min?
-RBTree.RBSet.mkRBSet_eq
-RBTree.RBSet.modifyP
-RBTree.RBSet.ofArray
-RBTree.RBSet.ofList
-RBTree.RBSet.sdiff
+RBTree.RBSet.lowerBoundP?_eq_findP?	16774939685370266342
+RBTree.RBSet.lowerBoundP?_exists	17971679138643274645
+RBTree.RBSet.lowerBoundP?_greatest	11356171633946514801
+RBTree.RBSet.lowerBoundP?_le	18352646036513947427
+RBTree.RBSet.lowerBoundP?_lt	14574356228571499354
+RBTree.RBSet.lowerBoundP?_mem	8571719548930711639
+RBTree.RBSet.lowerBoundP?_mem_toList	9043216535670728563
+RBTree.RBSet.lt_upperBound?	17621222179611945047
+RBTree.RBSet.lt_upperBoundP?	12656117348219498917
+RBTree.RBSet.map	9203951670215147106
+RBTree.RBSet.mapMonotone	17826179910488316278
+RBTree.RBSet.max!	6907634898180930869
+RBTree.RBSet.max?	12035338377711882814
+RBTree.RBSet.memP_iff_findP?	3516216248942750138
+RBTree.RBSet.memP_iff_lowerBoundP?	6813123665096596909
+RBTree.RBSet.memP_iff_upperBoundP?	8500964677894949410
+RBTree.RBSet.mem_congr	1813413655027942556
+RBTree.RBSet.mem_iff_find?	18051979962817124569
+RBTree.RBSet.mem_iff_lowerBound?	14598512210725758769
+RBTree.RBSet.mem_iff_mem_toList	7232222396699492715
+RBTree.RBSet.mem_iff_upperBound?	16699697441271992134
+RBTree.RBSet.mem_insert	2118205476361169658
+RBTree.RBSet.mem_insert_of_eq	4509873041702473759
+RBTree.RBSet.mem_insert_of_mem	10558406821480409233
+RBTree.RBSet.mem_insert_of_mem_toList	15501071261483572458
+RBTree.RBSet.mem_insert_self	11730929937721681144
+RBTree.RBSet.mem_of_mem_toList	11009017701816082894
+RBTree.RBSet.mem_toList	11605678168803764705
+RBTree.RBSet.mem_toList_insert	2926301660072956759
+RBTree.RBSet.mem_toList_insert_of_mem	3472887594508534394
+RBTree.RBSet.mem_toList_insert_self	16257060873991897583
+RBTree.RBSet.mem_toList_unique	16147237413996035027
+RBTree.RBSet.mergeWith	12741641957690256387
+RBTree.RBSet.min!	6907634898180930869
+RBTree.RBSet.min?	12035338377711882814
+RBTree.RBSet.mkRBSet_eq	16685135790733146786
+RBTree.RBSet.modifyP	16984737239934402760
+RBTree.RBSet.ofArray	16532424721179197993
+RBTree.RBSet.ofList	6138533390690122501
+RBTree.RBSet.sdiff	2290557068090053171
 RBTree.RBSet.single
-RBTree.RBSet.single_toList
+RBTree.RBSet.single_toList	3961530798915382661
 RBTree.RBSet.size
-RBTree.RBSet.size_eq
+RBTree.RBSet.size_eq	8804946203589061419
 RBTree.RBSet.toList
-RBTree.RBSet.toList_sorted
-RBTree.RBSet.toStream_eq
-RBTree.RBSet.toStream_toList
-RBTree.RBSet.union
+RBTree.RBSet.toList_sorted	17485439067823773558
+RBTree.RBSet.toStream_eq	17669309657918104091
+RBTree.RBSet.toStream_toList	9615050811427602096
+RBTree.RBSet.union	2290557068090053171
 RBTree.RBSet.upperBound?
-RBTree.RBSet.upperBound?_eq_find?
-RBTree.RBSet.upperBound?_exists
-RBTree.RBSet.upperBound?_ge
-RBTree.RBSet.upperBound?_mem
-RBTree.RBSet.upperBound?_mem_toList
+RBTree.RBSet.upperBound?_eq_find?	12448142664094611885
+RBTree.RBSet.upperBound?_exists	4726633565966387923
+RBTree.RBSet.upperBound?_ge	6630030611978536984
+RBTree.RBSet.upperBound?_mem	2787037481915162468
+RBTree.RBSet.upperBound?_mem_toList	222168796629919082
 RBTree.RBSet.upperBoundP?
-RBTree.RBSet.upperBoundP?_eq_findP?
-RBTree.RBSet.upperBoundP?_exists
-RBTree.RBSet.upperBoundP?_ge
-RBTree.RBSet.upperBoundP?_least
-RBTree.RBSet.upperBoundP?_mem
-RBTree.RBSet.upperBoundP?_mem_toList
-RBTree.RBSet.val_toList
+RBTree.RBSet.upperBoundP?_eq_findP?	5830370119764911525
+RBTree.RBSet.upperBoundP?_exists	15062557557361195472
+RBTree.RBSet.upperBoundP?_ge	18295107950814798930
+RBTree.RBSet.upperBoundP?_least	13723562801187662815
+RBTree.RBSet.upperBoundP?_mem	13729953546451068206
+RBTree.RBSet.upperBoundP?_mem_toList	3650178319564956700
+RBTree.RBSet.val_toList	18129278049001828811
 RBTree.instEmptyCollectionRBMap
 RBTree.instInhabitedRBMap
 RBTree.instReprRBColor
-RBTree.instReprRBColor.repr
+RBTree.instReprRBColor.repr	5577353375646887727
 RBTree.instReprRBNode
-RBTree.instReprRBNode.repr
+RBTree.instReprRBNode.repr	14841680580727491733
 RBTree.mkRBMap
 RBTree.mkRBSet
 SatisfiesM
-SatisfiesM.bind
-SatisfiesM.bind_pre
-SatisfiesM.imp
-SatisfiesM.map
-SatisfiesM.mapConst
-SatisfiesM.map_post
-SatisfiesM.map_pre
-SatisfiesM.of_true
-SatisfiesM.pure
-SatisfiesM.seq
-SatisfiesM.seqLeft
-SatisfiesM.seqRight
-SatisfiesM.seq_post
-SatisfiesM.seq_pre
-SatisfiesM.seq_pre'
-SatisfiesM.trivial
-SatisfiesM_EStateM_eq
-SatisfiesM_ExceptT_eq
-SatisfiesM_Except_eq
-SatisfiesM_Id_eq
-SatisfiesM_Option_eq
-SatisfiesM_ReaderT_eq
-SatisfiesM_StateRefT_eq
-SatisfiesM_StateT_eq
-Vector.mapFinIdxM_mk
-Vector.mapIdxM_mk
-Vector.mapM_mk
+SatisfiesM.bind	2965803487209562430
+SatisfiesM.bind_pre	3294379518376593367
+SatisfiesM.imp	5466906430123269818
+SatisfiesM.map	16824732419964798239
+SatisfiesM.mapConst	1459822536420010247
+SatisfiesM.map_post	7680208253667146772
+SatisfiesM.map_pre	16066061860497215492
+SatisfiesM.of_true	5871781415194570782
+SatisfiesM.pure	9213687894784037595
+SatisfiesM.seq	80588331646066155
+SatisfiesM.seqLeft	8919506393061837659
+SatisfiesM.seqRight	2464657717526356446
+SatisfiesM.seq_post	725575027755297982
+SatisfiesM.seq_pre	7296795375320738616
+SatisfiesM.seq_pre'	4031542772692846327
+SatisfiesM.trivial	17824076925360220267
+SatisfiesM_EStateM_eq	2144735409970285681
+SatisfiesM_ExceptT_eq	836994908681774339
+SatisfiesM_Except_eq	17332059051300223097
+SatisfiesM_Id_eq	4761529522271045442
+SatisfiesM_Option_eq	4655591214923192364
+SatisfiesM_ReaderT_eq	3571697879159346201
+SatisfiesM_StateRefT_eq	17862707106474639300
+SatisfiesM_StateT_eq	3732572834928500164
+Vector.mapFinIdxM_mk	4566466514748296797
+Vector.mapIdxM_mk	1725794840241431424
+Vector.mapM_mk	15102434909315348255
