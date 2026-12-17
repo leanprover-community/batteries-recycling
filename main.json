@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "repo": "leanprover-community/batteries-recycling",
+ "branch": "main",
+ "sha": "4c685033a73adcd2ce3e892af0d195aaab5182ca",
+ "run": "https://github.com/leanprover-community/batteries-recycling/actions/runs/49949409524",
+ "time": "2026-12-17T01:19:16+00:00",
+ "toolchain": "leanprover/lean4:v4.37.0",
+ "packages": [
+  {
+   "name": "batteries",
+   "url": "https://github.com/leanprover-community/batteries",
+   "rev": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+   "inputRev": "main",
+   "subDir": null
+  }
+ ],
+ "modules": [
+  "HashMap",
+  "HashMap.Basic",
+  "MonadSatisfying",
+  "MonadSatisfying.Array",
+  "MonadSatisfying.Basic",
+  "MonadSatisfying.Lean",
+  "MonadSatisfying.List",
+  "MonadSatisfying.Vector",
+  "RBTree",
+  "RBTree.Alter",
+  "RBTree.Basic",
+  "RBTree.Depth",
+  "RBTree.Lemmas",
+  "RBTree.WF"
+ ],
+ "declarations": {
+  "count": 769,
+  "sha256": "d4c583ed35f5cb7029d9bf47ed19d1a8d5de188e3bcfe28ee39b64ca24f783ec",
+  "file": "main.decls.txt"
+ }
+}
