@@ -2,15 +2,15 @@
  "schema": 1,
  "repo": "leanprover-community/batteries-recycling",
  "branch": "main",
- "sha": "77405764ee0ab7a3b067261c03a6d0d804646318",
- "run": "https://github.com/leanprover-community/batteries-recycling/actions/runs/49976598922",
- "time": "2026-12-17T04:34:31+00:00",
- "toolchain": "leanprover/lean4:v4.37.0",
+ "sha": "c94da7f1207b1a0e493b3f20a24de79df8c6b57b",
+ "run": "https://github.com/leanprover-community/batteries-recycling/actions/runs/50225575180",
+ "time": "2026-12-18T04:35:07+00:00",
+ "toolchain": "leanprover/lean4:v4.38.0-rc1",
  "packages": [
   {
    "name": "batteries",
    "url": "https://github.com/leanprover-community/batteries",
-   "rev": "fc33805fd43cc4f0744b7c64644661b7ed786b41",
+   "rev": "8002ef06ee5effdaac88429206cffe6a99bd5bfc",
    "inputRev": "main",
    "subDir": null
   }
@@ -32,8 +32,8 @@
   "RBTree.WF"
  ],
  "declarations": {
-  "count": 1425,
-  "sha256": "7baa323b3b8f13bc3927ebc554337d1baf84eb9b3565bd12a0493b031765d5d7",
+  "count": 1387,
+  "sha256": "0bbec9ca90ab07750cbbf0e65f7fc5320d85af23fb63f5935708a10ad48d7e7d",
   "file": "main.decls.txt"
  }
 }
