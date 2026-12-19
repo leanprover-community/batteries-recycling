@@ -2,9 +2,9 @@
  "schema": 1,
  "repo": "leanprover-community/batteries-recycling",
  "branch": "main",
- "sha": "ef1cd93d6b171385188a8804f2ab78a76021c5ce",
- "run": "https://github.com/leanprover-community/batteries-recycling/actions/runs/50401528796",
- "time": "2026-12-18T22:27:53+00:00",
+ "sha": "480512eb0f5aeb5572d01cb47d37aea85e406685",
+ "run": "https://github.com/leanprover-community/batteries-recycling/actions/runs/50441222826",
+ "time": "2026-12-19T04:06:20+00:00",
  "toolchain": "leanprover/lean4:v4.38.0-rc1",
  "packages": [
   {
