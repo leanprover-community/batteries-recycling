@@ -2,15 +2,15 @@
  "schema": 1,
  "repo": "leanprover-community/batteries-recycling",
  "branch": "nightly-testing",
- "sha": "e2837c413f3f918462c50b329ca5f2161e4354df",
- "run": "https://github.com/leanprover-community/batteries-recycling/actions/runs/51778927558",
- "time": "2026-12-25T11:38:46+00:00",
+ "sha": "69aabb022c013dd1864c7ae44538ca68eae6f637",
+ "run": "https://github.com/leanprover-community/batteries-recycling/actions/runs/51865202667",
+ "time": "2026-12-25T23:37:55+00:00",
  "toolchain": "leanprover/lean4:nightly-2026-12-25",
  "packages": [
   {
    "name": "batteries",
    "url": "https://github.com/leanprover/downstream-lean4",
-   "rev": "f007e1b23db69e24cf628103eeb1ed8a327d1085",
+   "rev": "0731ebe7c015a7dfd0bedb12634ad5b4800cf322",
    "inputRev": "green",
    "subDir": "batteries"
   }
